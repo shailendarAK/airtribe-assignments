@@ -15,9 +15,9 @@ import java.util.List;
 
 public class EnrollmentService {
 
-    private List<Enrollment> enrollments = new ArrayList<>();
-    private StudentService studentService;
-    private CourseService courseService;
+    private final List<Enrollment> enrollments = new ArrayList<>();
+    private final StudentService studentService;
+    private final CourseService courseService;
 
     public EnrollmentService(StudentService studentService, CourseService courseService) {
         this.studentService = studentService;
